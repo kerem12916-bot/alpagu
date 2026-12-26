@@ -1,0 +1,21 @@
+name: Feature request
+description: Suggest an improvement to the document workflow
+title: "[Feature] "
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What would you like to accomplish?
+    validations:
+      required: true
+  - type: textarea
+    id: workflow
+    attributes:
+      label: How should it work?
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
+      description: Use fictional or redacted examples only.
